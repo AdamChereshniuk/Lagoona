@@ -3,7 +3,7 @@
 **Lagoona** — это адаптивный веб-сайт туристической компании с красивыми анимациями и визуальными эффектами. Только вёрстка.
 
 🌐 Просмотр:
-[Lagoona](https://cheradam13.github.io/Lagoona/)
+[Lagoona](https://adamchereshniuk.github.io/Lagoona/)
 
 🎨 Макет:
 [Figma](https://www.figma.com/design/tjkkfkHDXlGscyVbS3emln/Lagoona?node-id=0-1&p=f&t=imdj5c8wQjq11Roh-0)
