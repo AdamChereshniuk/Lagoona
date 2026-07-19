@@ -189,8 +189,8 @@ body {
     outline: none;
 }
 
-/* header-wrapper */
-.header-wrapper {
+/* header-bottom */
+.header-bottom {
     align-items: center;
     background-color: var(--white-color);
     padding: 14px 45px;
@@ -220,7 +220,7 @@ body {
     outline: none;
 }
 
-.btn-wrapper {
+.header-btns {
     display: flex;
     gap: 40px;
 }
@@ -817,18 +817,18 @@ body {
     line-height: 190%;
 }
 
-.agreement {
+.footer-agreement {
     color: var(--yellow-color);
     font-size: 16px;
     font-weight: 400;
 }
 
 /* block 2 */
-.footer-item-address {
+.footer-main {
     font-style: normal;
 }
 
-.footer-address-descr {
+.footer-main-descr {
     margin-bottom: 15px;
     width: 100%;
     max-width: 359px;
